@@ -85,22 +85,26 @@
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=c,cpp,java,html,css&theme=light" alt="Programming Languages"/>
+<img src="https://skillicons.dev/icons?i=c,cpp,python,java,js,ts,html,css,solidity&theme=light" alt="Programming Languages"/>
 
-### Embedded & Hardware
+### Development & Frameworks
 
-<img src="https://skillicons.dev/icons?i=arduino,matlab&theme=light" alt="Embedded and Hardware"/>
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,vite,tailwind,threejs,bootstrap,arduino&theme=light" alt="Development Tools"/>
 
-### VLSI & Digital Design
+### VLSI & EDA Tools
 
-<img src="https://img.shields.io/badge/Verilog-HDL-EF93C4?style=for-the-badge&labelColor=1A1A1A" alt="Verilog HDL"/>
+<img src="https://img.shields.io/badge/Verilog-RTL%20Design-EF93C4?style=for-the-badge&labelColor=1A1A1A" alt="Verilog"/>
 <img src="https://img.shields.io/badge/SystemVerilog-Verification-F8BBD0?style=for-the-badge&labelColor=1A1A1A" alt="SystemVerilog"/>
-<img src="https://img.shields.io/badge/Multisim-Circuit%20Simulation-FF69B4?style=for-the-badge&labelColor=1A1A1A" alt="Multisim"/>
-<img src="https://img.shields.io/badge/ESP32-IoT-EF93C4?style=for-the-badge&logo=espressif&logoColor=white&labelColor=1A1A1A" alt="ESP32"/>
+<img src="https://img.shields.io/badge/Cadence%20Xcelium-xrun%20Simulation-FF69B4?style=for-the-badge&labelColor=1A1A1A" alt="Cadence Xcelium (xrun) simulation"/>
+<img src="https://img.shields.io/badge/Cadence%20Genus-Synthesis-EF93C4?style=for-the-badge&labelColor=1A1A1A" alt="Cadence Genus synthesis"/>
+<img src="https://img.shields.io/badge/Cadence%20Innovus-Physical%20Design-F8BBD0?style=for-the-badge&labelColor=1A1A1A" alt="Cadence Innovus physical design"/>
+<img src="https://img.shields.io/badge/KiCad-PCB%20Design-FF69B4?style=for-the-badge&logo=kicad&logoColor=white&labelColor=1A1A1A" alt="KiCad"/>
+<img src="https://img.shields.io/badge/Multisim-Circuit%20Simulation-EF93C4?style=for-the-badge&labelColor=1A1A1A" alt="Multisim"/>
+<img src="https://img.shields.io/badge/ESP32-IoT-F8BBD0?style=for-the-badge&logo=espressif&logoColor=white&labelColor=1A1A1A" alt="ESP32"/>
 
 ### Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=light" alt="Tools and Platforms"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,linux,mysql,matlab&theme=light" alt="Tools and Platforms"/>
 
 <br/>
 
