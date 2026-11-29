@@ -1,6 +1,6 @@
 
 <!-- ===================================================== -->
-<!--                 JOAN T | GITHUB PROFILE                -->
+<!--                 JEEVANANTHAM V | GITHUB PROFILE                -->
 <!-- ===================================================== -->
 
 <div align="center">
@@ -13,7 +13,7 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=JOAN%20T&fontSize=70&fontColor=ffffff" width="100%" alt="Pink Header"/>
 </picture>
 
-# Hey there, I'm JOAN T 👋
+# Hey there, I'm JEEVANANTHAM V 👋
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Electronics+%26+Communication+Engineer;Aspiring+VLSI+Physical+Design+Engineer;Software+%26+Core+Electronics+Enthusiast;Creative+Thinker+%F0%9F%8C%B8;Turning+Ideas+Into+Reality+%E2%9C%A8" alt="Typing Animation"/>
 
@@ -45,7 +45,7 @@
 <tr>
 <td width="65%" valign="middle">
 
-### Hi, I'm JOAN T!
+### Hi, I'm JEEVANANTHAM V!
 
 - 🎓 Third-year **B.E. Electronics and Communication Engineering** student at Hindusthan College of Engineering and Technology, Coimbatore (2024–2028) · **CGPA 8.2/10**
 - 🏆 **Led 3 hackathon teams** from problem statement to working prototype. Our **Smart SOS Emergency Button** placed in the **Top 10**.
@@ -55,7 +55,7 @@
 - 🔬 Core interests: Embedded Systems, IoT, Digital System Design, VLSI and Communication Systems.
 - 📜 NPTEL certified: Introduction to IoT · Industry 4.0 & Industrial IoT · Fundamentals of AI.
 - 🎯 Seeking an **embedded systems / core electronics** or **software development** internship.
-- 📩 Email: **joanece07@gmail.com**
+- 📩 Email: **jeevananthamv840@gmail.com**
 
 <br/>
 
@@ -148,14 +148,14 @@
 
 <img
   height="180"
-  src="https://github-readme-stats.vercel.app/api?username=JOANT3&show_icons=true&include_all_commits=true&cache_seconds=21600&theme=default&title_color=EF93C4&icon_color=FF69B4&text_color=333333&border_color=F8BBD0&hide_border=false"
-  alt="JOAN T GitHub Statistics"
+  src="https://github-readme-stats.vercel.app/api?username=jeevanantham1v&show_icons=true&include_all_commits=true&cache_seconds=21600&theme=default&title_color=EF93C4&icon_color=FF69B4&text_color=333333&border_color=F8BBD0&hide_border=false"
+  alt="JJEEVANANTHAM V GitHub Statistics"
 />
 
 <img
   height="180"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=JOANT3&layout=compact&langs_count=8&cache_seconds=21600&theme=default&title_color=EF93C4&text_color=333333&border_color=F8BBD0"
-  alt="JOAN T Most Used Languages"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeevanantham1v&layout=compact&langs_count=8&cache_seconds=21600&theme=default&title_color=EF93C4&text_color=333333&border_color=F8BBD0"
+  alt="JEEVANANTHAM V Most Used Languages"
 />
 
 </div>
@@ -165,7 +165,7 @@
 
 ### 🔥 GitHub Contribution Streak
 
-<img width="85%" src="https://streak-stats.demolab.com?user=JOANT3&theme=dark&hide_border=true&background=0D1117&stroke=EF93C4&ring=FF69B4&fire=F8BBD0&currStreakLabel=EF93C4&sideLabels=F8BBD0&dates=FFFFFF" alt="GitHub Contribution Streak"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=jeevanantham1v&theme=dark&hide_border=true&background=0D1117&stroke=EF93C4&ring=FF69B4&fire=F8BBD0&currStreakLabel=EF93C4&sideLabels=F8BBD0&dates=FFFFFF" alt="GitHub Contribution Streak"/>
 
 <br/><br/>
 
@@ -177,11 +177,11 @@
 
 <div align="center">
 
-<a href="https://github.com/JOANT3">
+<a href="https://github.com/jeevanantham1v">
   <img
-    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=JOANT3&bg_color=ffffff&color=EF93C4&line=FF69B4&point=EC6EAE&area=true&hide_border=true"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=jeevanantham1v&bg_color=ffffff&color=EF93C4&line=FF69B4&point=EC6EAE&area=true&hide_border=true"
     width="95%"
-    alt="JOANT3 Contribution Activity Graph"
+    alt="jeevanantham1v Contribution Activity Graph"
   />
 </a>
 
@@ -196,9 +196,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JOANT3/JOANT3/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/JOANT3/JOANT3/output/github-contribution-grid-snake.svg"/>
-  <img src="https://raw.githubusercontent.com/JOANT3/JOANT3/output/github-contribution-grid-snake.svg" width="100%" alt="JOANT3 Contribution Snake"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jeevanantham1v/jeevanantham1v/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jeevanantham1v/jeevanantham1v/output/github-contribution-grid-snake.svg"/>
+  <img src="https://raw.githubusercontent.com/jeevanantham1v/jeevanantham1v/output/github-contribution-grid-snake.svg" width="100%" alt="jeevanantham1v Contribution Snake"/>
 </picture>
 
 </div>
@@ -220,9 +220,6 @@ I'm always excited to connect with developers, creators and technology enthusias
 <img src="https://img.shields.io/badge/LinkedIn-JOAN%20T-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
-<a href="https://www.instagram.com/_joannnnn__/">
-<img src="https://img.shields.io/badge/Instagram-joannnnn-F8BBD0?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
 
 <a href="mailto:joanece07@gmail.com">
 <img src="https://img.shields.io/badge/Email-Contact%20Me-FF69B4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
@@ -242,9 +239,9 @@ I'm always excited to connect with developers, creators and technology enthusias
 
 <hr/>
 
-<h3>Made with 💗 by JOAN T</h3>
+<h3>Made with 💗 by JEEVANANTHAM V</h3>
 
-<p><sub>© 2026 JOAN T | All Rights Reserved</sub></p>
+<p><sub>© 2026 JEEVANANTHAM V | All Rights Reserved</sub></p>
 
 </div>
 
