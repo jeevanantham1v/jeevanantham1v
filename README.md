@@ -151,13 +151,13 @@
 
 <img
   height="180"
-  src="https://github-readme-stats.vercel.app/api?username=jeevanantham1v&show_icons=true&include_all_commits=true&cache_seconds=21600&theme=default&title_color=EF93C4&icon_color=FF69B4&text_color=333333&border_color=F8BBD0&hide_border=false"
+  src="https://github-readme-stats.vercel.app/api?username=jeevanantham1v&show_icons=true&include_all_commits=true&cache_seconds=21601&theme=default&title_color=EF93C4&icon_color=FF69B4&text_color=333333&border_color=F8BBD0&hide_border=false"
   alt="JEEVANANTHAM V GitHub Statistics"
 />
 
 <img
   height="180"
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeevanantham1v&layout=compact&langs_count=8&cache_seconds=21600&theme=default&title_color=EF93C4&text_color=333333&border_color=F8BBD0"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeevanantham1v&layout=compact&langs_count=8&cache_seconds=21601&theme=default&title_color=EF93C4&text_color=333333&border_color=F8BBD0"
   alt="JEEVANANTHAM V Most Used Languages"
 />
 
