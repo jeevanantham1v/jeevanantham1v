@@ -17,7 +17,7 @@ jobs:
       - name: Generate Pink Snake
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: JOANT3
+          github_user_name: jeevanantham1v
           outputs: |
             dist/github-contribution-grid-snake.svg?color_snake=%23FF69B4&color_dots=%23FCE4EC,%23F8BBD0,%23EF93C4,%23EC6EAE,%23FF69B4
             dist/github-contribution-grid-snake-dark.svg?color_snake=%23FF69B4&color_dots=%23FCE4EC,%23F8BBD0,%23EF93C4,%23EC6EAE,%23FF69B4
