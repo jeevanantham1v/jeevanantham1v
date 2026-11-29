@@ -168,7 +168,7 @@
 
 ### 🔥 GitHub Contribution Streak
 
-<img width="85%" src="https://streak-stats.demolab.com?user=jeevanantham1v&theme=dark&hide_border=true&background=0D1117&stroke=EF93C4&ring=FF69B4&fire=F8BBD0&currStreakLabel=EF93C4&sideLabels=F8BBD0&dates=FFFFFF" alt="GitHub Contribution Streak"/>
+<img width="85%" src="https://streak-stats.demolab.com?user=jeevanantham1v&mode=weekly&theme=dark&hide_border=true&background=0D1117&stroke=EF93C4&ring=FF69B4&fire=F8BBD0&currStreakLabel=EF93C4&sideLabels=F8BBD0&dates=FFFFFF" alt="GitHub Contribution Streak"/>
 
 <br/><br/>
 
@@ -219,8 +219,12 @@ I'm always excited to connect with developers, creators and technology enthusias
 
 <br/><br/>
 
+<a href="https://www.linkedin.com/in/jeevanantham-v-231626347/">
+<img src="https://img.shields.io/badge/LinkedIn-JEEVANANTHAM%20V-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
 <a href="https://github.com/jeevanantham1v">
-<img src="https://img.shields.io/badge/GitHub-jeevanantham1v-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GitHub-jeevanantham1v-F8BBD0?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 <a href="mailto:jeevananthamv840@gmail.com">
